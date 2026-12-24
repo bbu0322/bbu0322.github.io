@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About — REELHOUSE</title>
+  <meta name="description" content="민지수(JISU MIN) 자기소개, 핵심 강점, 제작 원칙, NLE 4단 트랙 AI 프로덕션 파이프라인.">
+  <meta name="theme-color" content="#CBE7FF">
+
+  <!-- Open Graph (TODO: 실제 배포 도메인 및 OG 이미지 경로로 교체) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About — REELHOUSE">
+  <meta property="og:description" content="기획부터 생성·합성·후반까지 직접 깎아내는 AI 크리에이티브 프로듀서 민지수.">
+  <meta property="og:image" content="assets/og-cover.jpg">
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문으로 바로가기</a>
+
+  <div class="frame-shell">
+    <div class="card">
+      <canvas class="bg-fluid" aria-hidden="true"></canvas>
+      <div class="bg-gloss" aria-hidden="true"></div>
+      <canvas class="bg-pixels" aria-hidden="true"></canvas>
+
+      <div class="scroller">
+        <header class="topbar">
+          <nav class="nav" aria-label="주요 메뉴">
+            <a class="nav__logo" href="index.html" aria-label="REELHOUSE 홈">
+              <span class="logo-mark">
+                <span class="onair-dot" aria-hidden="true"></span>
+                <span>REELHOUSE</span>
+              </span>
+              <span class="logo-sub">JISU MIN · AI CREATIVE PRODUCER</span>
+            </a>
+
+            <button class="nav__burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-items">
+              <span></span>
+              <span></span>
+            </button>
+
+            <div class="nav__items" id="nav-items">
+              <a class="nav__item" href="index.html">
+                <small>1</small><span data-roll>Home</span>
+              </a>
+              <a class="nav__item" href="works.html">
+                <small>2</small><span data-roll>Works</span>
+              </a>
+              <a class="nav__item" href="about.html" aria-current="page">
+                <small>3</small><span data-roll>About</span>
+              </a>
+              <a class="nav__item" href="contact.html">
+                <small>4</small><span data-roll>Contact</span>
+              </a>
+              <div class="nav__mobile-meta">
+                <span class="pill pill--clock" data-clock aria-label="서울 현재 시각">Seoul Time</span>
+                <span class="pill"><span class="dot" aria-hidden="true"></span>Open to new roles</span>
+              </div>
+            </div>
+          </nav>
+
+          <div class="actions">
+            <span class="pill pill--clock" data-clock aria-label="서울 현재 시각">Seoul Time</span>
+            <span class="pill"><span class="dot" aria-hidden="true"></span>Open to new roles</span>
+            <a class="pill pill--dark" href="contact.html">
+              <span data-roll>Contact Me</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </header>
+
+        <main id="main-content" class="about-main">
+          <div class="container">
+            <header class="page-header">
+              <span class="kicker">REELHOUSE · ABOUT &amp; PIPELINE</span>
+              <h1 class="page-title">About Jisu Min</h1>
+            </header>
+
+            <!-- 프로필 슬롯 + 짧은 소개 & 강점 키워드 -->
+            <section class="about-hero" aria-label="크리에이터 프로필 및 소개">
+              <div class="profile-card">
+                <div class="profile-card__media">
+                  <!-- TODO: 실제 프로필 사진(assets/profile.webp)을 넣으려면 아래 SVG를 <img>로 교체하세요. -->
+                  <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="60" cy="40" r="22" stroke="rgba(16,32,46,0.28)" stroke-width="1.5" stroke-dasharray="4 3"/>
+                    <path d="M22 108c0-21 17-38 38-38s38 17 38 38" stroke="rgba(16,32,46,0.28)" stroke-width="1.5" stroke-dasharray="4 3"/>
+                    <circle cx="60" cy="70" r="3.5" fill="#0284C7"/>
+                  </svg>
+                  <span style="font-family: var(--font-mono); font-size: 11px; color: var(--text-muted);">profile.webp 슬롯</span>
+                </div>
+                <div class="profile-card__meta">
+                  <div class="profile-card__name">민지수 · JISU MIN</div>
+                  <div class="profile-card__role">AI Creative Producer</div>
+                </div>
+              </div>
+
+              <div class="about-copy">
+                <p class="about-copy__text">
+                  현장 경험과 워킹홀리데이로 다진 공감력, 그리고 AI·영상 훈련으로 익힌 빠른 적응력을 바탕으로 기획부터 생성·합성·후반까지 직접 깎아냅니다. Higgsfield·Google Flow·ComfyUI·Dreamina로 장면을 뽑고, SUNO·ElevenLabs·SpeechGen.io로 사운드를 입힌 뒤, Premiere Pro·After Effects·Photoshop으로 디테일을 완성합니다.
+                </p>
+
+                <div class="strength-group">
+                  <span class="strength-label">Core Strengths · CliftonStrengths</span>
+                  <div class="strength-tags" aria-label="핵심 강점 키워드">
+                    <span class="strength-tag">긍정</span>
+                    <span class="strength-tag">적응</span>
+                    <span class="strength-tag">발상</span>
+                    <span class="strength-tag">사교성</span>
+                    <span class="strength-tag">공감</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 제작 기준 3가지 카드 -->
+            <section class="section-block" aria-labelledby="principles-heading">
+              <div class="section-block__head">
+                <span class="kicker">PRODUCTION PRINCIPLES</span>
+                <h2 class="section-block__title" id="principles-heading">제작 기준</h2>
+              </div>
+
+              <div class="principles-grid">
+                <article class="principle-card">
+                  <span class="principle-card__num">01</span>
+                  <h3>NO BGM &amp; 사운드 분리</h3>
+                  <p>AI 영상 생성 시 배경음악을 배제하고, 현장음·ASMR 효과음·보이스·BGM 트랙을 분리 설계해 후반 편집 단계에서 리듬과 믹싱 완성도를 통제합니다.</p>
+                </article>
+                <article class="principle-card">
+                  <span class="principle-card__num">02</span>
+                  <h3>씬·캐릭터 일관성 관리</h3>
+                  <p>캐릭터 비율, 눈 모양, 시그니처 컬러, 가구·소품 배치 등 연속성의 기준점을 먼저 고정해 장면이 바뀌어도 하나의 세계관으로 이어지게 만듭니다.</p>
+                </article>
+                <article class="principle-card">
+                  <span class="principle-card__num">03</span>
+                  <h3>체크리스트 기반 검수</h3>
+                  <p>유연한 발상과 빠른 실행에 검수 기준을 더해, 타이틀 세이프존·색온도·오디오 레벨·프레임 디테일을 마감 전 단계마다 꼼꼼하게 확인합니다.</p>
+                </article>
+              </div>
+            </section>
+
+            <!-- NLE 4단 트랙 스타일 파이프라인 -->
+            <section class="section-block" aria-labelledby="pipeline-heading">
+              <div class="section-block__head">
+                <span class="kicker">TOOL STACK · TIMELINE VIEW</span>
+                <h2 class="section-block__title" id="pipeline-heading">4단 NLE 제작 파이프라인</h2>
+              </div>
+
+              <div class="nle-flow-bar" aria-label="제작 흐름">
+                <span><strong>IN</strong> · 기획 · 레퍼런스</span>
+                <span aria-hidden="true">→</span>
+                <span><strong>PIPELINE</strong> · 생성 · 디자인 · 사운드 · 후반 합성</span>
+                <span aria-hidden="true">→</span>
+                <span><strong>OUT</strong> · 최종 마스터</span>
+              </div>
+
+              <div class="nle-timeline">
+                <div class="nle-track">
+                  <div class="nle-track__head">
+                    <span class="nle-track__id">TRACK 01 · V1</span>
+                    <span class="nle-track__name">AI Video &amp; Image</span>
+                    <span class="nle-track__role">Scene Gen &amp; Motion</span>
+                  </div>
+                  <div class="nle-track__lane">
+                    <span class="nle-clip" style="--clip-color: #0284C7;">Higgsfield AI</span>
+                    <span class="nle-clip" style="--clip-color: #0284C7;">Google Flow</span>
+                    <span class="nle-clip" style="--clip-color: #0284C7;">ComfyUI</span>
+                    <span class="nle-clip" style="--clip-color: #0284C7;">Dreamina</span>
+                    <span class="nle-clip" style="--clip-color: #0284C7;">Google AI Studio</span>
+                  </div>
+                </div>
+
+                <div class="nle-track">
+                  <div class="nle-track__head">
+                    <span class="nle-track__id">TRACK 02 · V2</span>
+                    <span class="nle-track__name">Visual &amp; Design</span>
+                    <span class="nle-track__role">Key Art &amp; Retouching</span>
+                  </div>
+                  <div class="nle-track__lane">
+                    <span class="nle-clip" style="--clip-color: #0EA5E9;">Adobe Photoshop</span>
+                  </div>
+                </div>
+
+                <div class="nle-track">
+                  <div class="nle-track__head">
+                    <span class="nle-track__id">TRACK 03 · A1</span>
+                    <span class="nle-track__name">Audio &amp; Voice</span>
+                    <span class="nle-track__role">Score, SFX &amp; VO</span>
+                  </div>
+                  <div class="nle-track__lane">
+                    <span class="nle-clip" style="--clip-color: #38BDF8;">SUNO</span>
+                    <span class="nle-clip" style="--clip-color: #38BDF8;">ElevenLabs</span>
+                    <span class="nle-clip" style="--clip-color: #38BDF8;">SpeechGen.io</span>
+                  </div>
+                </div>
+
+                <div class="nle-track">
+                  <div class="nle-track__head">
+                    <span class="nle-track__id">TRACK 04 · FX</span>
+                    <span class="nle-track__name">Editing &amp; VFX</span>
+                    <span class="nle-track__role">Cut, Roto &amp; Compositing</span>
+                  </div>
+                  <div class="nle-track__lane">
+                    <span class="nle-clip" style="--clip-color: #10202E;">Adobe Premiere Pro</span>
+                    <span class="nle-clip" style="--clip-color: #10202E;">Adobe After Effects</span>
+                    <span class="nle-clip" style="--clip-color: #10202E;">Google Vids</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </main>
+
+        <footer class="footer">
+          <div class="footer__status">
+            <span class="pill"><span class="dot" aria-hidden="true"></span>Open to new roles</span>
+            <a class="pill pill--dark" href="contact.html">
+              <span data-roll>Contact Me</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <p class="footer__copy">Copyright © 2026 by Jisu Min. REELHOUSE</p>
+          <!-- TODO: 아래 링크들을 실제 이메일·이력서 PDF·SNS URL로 교체하세요. -->
+          <ul class="footer__links">
+            <li><a href="mailto:jisu.min@example.com">Email</a></li>
+            <li><a href="#resume-todo">Resume</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

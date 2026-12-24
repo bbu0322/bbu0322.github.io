@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact — REELHOUSE</title>
+  <meta name="description" content="민지수(JISU MIN) 협업·채용 문의, 이메일 복사, 이력서 PDF 및 채널 링크.">
+  <meta name="theme-color" content="#CBE7FF">
+
+  <!-- Open Graph (TODO: 실제 배포 도메인 및 OG 이미지 경로로 교체) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact — REELHOUSE">
+  <meta property="og:description" content="AI 콘텐츠 프로덕션, 광고 영상, 편집·합성 협업 및 채용 문의.">
+  <meta property="og:image" content="assets/og-cover.jpg">
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문으로 바로가기</a>
+
+  <div class="frame-shell">
+    <div class="card">
+      <canvas class="bg-fluid" aria-hidden="true"></canvas>
+      <div class="bg-gloss" aria-hidden="true"></div>
+      <canvas class="bg-pixels" aria-hidden="true"></canvas>
+
+      <div class="scroller">
+        <header class="topbar">
+          <nav class="nav" aria-label="주요 메뉴">
+            <a class="nav__logo" href="index.html" aria-label="REELHOUSE 홈">
+              <span class="logo-mark">
+                <span class="onair-dot" aria-hidden="true"></span>
+                <span>REELHOUSE</span>
+              </span>
+              <span class="logo-sub">JISU MIN · AI CREATIVE PRODUCER</span>
+            </a>
+
+            <button class="nav__burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-items">
+              <span></span>
+              <span></span>
+            </button>
+
+            <div class="nav__items" id="nav-items">
+              <a class="nav__item" href="index.html">
+                <small>1</small><span data-roll>Home</span>
+              </a>
+              <a class="nav__item" href="works.html">
+                <small>2</small><span data-roll>Works</span>
+              </a>
+              <a class="nav__item" href="about.html">
+                <small>3</small><span data-roll>About</span>
+              </a>
+              <a class="nav__item" href="contact.html" aria-current="page">
+                <small>4</small><span data-roll>Contact</span>
+              </a>
+              <div class="nav__mobile-meta">
+                <span class="pill pill--clock" data-clock aria-label="서울 현재 시각">Seoul Time</span>
+                <span class="pill"><span class="dot" aria-hidden="true"></span>Open to new roles</span>
+              </div>
+            </div>
+          </nav>
+
+          <div class="actions">
+            <span class="pill pill--clock" data-clock aria-label="서울 현재 시각">Seoul Time</span>
+            <span class="pill"><span class="dot" aria-hidden="true"></span>Open to new roles</span>
+            <a class="pill pill--dark" href="contact.html">
+              <span data-roll>Contact Me</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </header>
+
+        <main id="main-content" class="contact-main">
+          <div class="container">
+            <header class="page-header">
+              <span class="kicker">REELHOUSE · CONTACT</span>
+              <h1 class="page-title">Let’s stream your next story.</h1>
+              <p class="page-lead">
+                AI 프로덕션 워크플로우, 브랜드 필름, 뮤직비디오, 숏폼 시리즈 협업 및 채용 제안을 기다리고 있습니다.
+              </p>
+            </header>
+
+            <section class="contact-grid" aria-label="연락처 및 채널">
+              <div class="contact-card">
+                <span class="pill" style="width: fit-content;"><span class="dot" aria-hidden="true"></span>Open to new roles · Seoul</span>
+                <h2 style="font-family: var(--font-display); font-size: clamp(22px, 2.2vw, 30px); letter-spacing: -0.02em;">
+                  협업 · 채용 문의
+                </h2>
+                <p style="font-size: 14.5px; color: var(--text-muted); word-break: keep-all;">
+                  아래 버튼으로 이메일 주소를 바로 복사하거나, 이력서 PDF 슬롯을 통해 전체 경력을 확인하실 수 있습니다.
+                  (실제 주소와 PDF 링크는 <code style="font-family: var(--font-mono); color: var(--accent); font-weight: 600;">projects.js</code> 상단 <code style="font-family: var(--font-mono); color: var(--accent); font-weight: 600;">JISU_CONFIG</code>에서 한 번에 교체됩니다.)
+                </p>
+
+                <div class="email-box">
+                  <span class="email-box__addr" id="contactEmail">jisu.min@example.com</span>
+                  <button type="button" class="btn btn--accent btn--sm" id="copyEmailBtn">이메일 복사</button>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                  <!-- TODO: projects.js의 resumeUrl을 실제 PDF 경로로 교체하세요. -->
+                  <a href="#resume-todo" class="btn btn--ghost" id="resumeDownloadBtn">
+                    <span>이력서 PDF 다운로드</span>
+                    <span aria-hidden="true">↓</span>
+                  </a>
+                  <a href="works.html" class="btn btn--ghost">
+                    <span>Works 보기</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- SNS / 채널 링크 카드 (projects.js JISU_CONFIG.socials 기반 자동 생성) -->
+              <div class="channel-list" id="channelList" aria-label="채널 링크"></div>
+            </section>
+          </div>
+        </main>
+
+        <footer class="footer">
+          <div class="footer__status">
+            <span class="pill"><span class="dot" aria-hidden="true"></span>Open to new roles</span>
+            <a class="pill pill--dark" href="contact.html">
+              <span data-roll>Contact Me</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <p class="footer__copy">Copyright © 2026 by Jisu Min. REELHOUSE</p>
+          <!-- TODO: 아래 링크들을 실제 이메일·이력서 PDF·SNS URL로 교체하세요. -->
+          <ul class="footer__links">
+            <li><a href="mailto:jisu.min@example.com">Email</a></li>
+            <li><a href="#resume-todo">Resume</a></li>
+            <li><a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
